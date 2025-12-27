@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook Profile Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body>
+    <div class="facebook-container">
+        <header class="facebook-header">
+            <h1 class="facebook-title">
+                <i class="bi bi-facebook"></i>
+                Facebook Profile Explorer
+            </h1>
+            <p class="facebook-subtitle">Get your Facebook profile information using Graph API</p>
+        </header>
+
+        <main class="facebook-main">
+            <div class="facebook-controls">
+                <div class="facebook-input-wrapper">
+                    <i class="bi bi-key facebook-input-icon"></i>
+                    <input 
+                        type="text" 
+                        id="facebook-token-input" 
+                        class="facebook-token-input" 
+                        placeholder="Enter your Facebook Access Token..."
+                    >
+                </div>
+                <div class="facebook-buttons">
+                    <button id="facebook-fetch-btn" class="facebook-btn facebook-btn-primary">
+                        <i class="bi bi-person-circle"></i>
+                        <span>Get My Profile</span>
+                    </button>
+                    <button id="facebook-clear-btn" class="facebook-btn facebook-btn-secondary">
+                        <i class="bi bi-x-circle"></i>
+                        <span>Clear</span>
+                    </button>
+                </div>
+            </div>
+
+            <div id="facebook-loading" class="facebook-loading" style="display: none;">
+                <div class="facebook-spinner"></div>
+                <p>Loading profile...</p>
+            </div>
+
+            <div id="facebook-error" class="facebook-error" style="display: none;">
+                <i class="bi bi-exclamation-triangle"></i>
+                <p id="facebook-error-message"></p>
+            </div>
+
+            <div id="facebook-results" class="facebook-results"></div>
+        </main>
+
+        <footer class="facebook-footer">
+            <p>Powered by Facebook Graph API</p>
+            <p>API Documentation: <a href="https://developers.facebook.com/docs/graph-api" target="_blank">developers.facebook.com/docs/graph-api</a></p>
+        </footer>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
